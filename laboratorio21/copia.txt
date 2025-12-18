@@ -1,0 +1,2 @@
+Texto a copiar en copia.txt - Ejercicio07
+Laboratorio 21 - Python
