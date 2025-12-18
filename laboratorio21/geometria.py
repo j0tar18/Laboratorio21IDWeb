@@ -1,4 +1,5 @@
-"""3. Usando una jerarquía de clases que permita calcular el área y el perímetro de Rectángulo, Triángulo y Círculo. Crear una lista con un objeto de cada figura y mostrar sus datos"""
+"""3. Usando una jerarquía de clases que permita calcular el área y el perímetro de Rectángulo,
+Triángulo y Círculo. Crear una lista con un objeto de cada figura y mostrar sus datos"""
 
 import math
 
@@ -59,7 +60,6 @@ class Triangulo(Figura):
         print(f"Lados: {self.lado1}, {self.lado2}, {self.lado3}")
         print(f"Área: {self.calcular_area():.2f}")
         print(f"Perímetro: {self.calcular_perimetro():.2f}")
-
 
 class Circulo(Figura):
     

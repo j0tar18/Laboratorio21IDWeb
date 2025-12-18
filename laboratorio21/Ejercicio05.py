@@ -8,13 +8,6 @@ Realizar la operación, pero manejar las excepciones:
 • Valores inválidos → manejar ValueError
 • Operador inválido → lanzar una excepción personalizada (crear clase que herede de Exception)"""
 
-"""
-Laboratorio 21 - Ejercicio 5
-Autor: [Tu Nombre]
-Colaboración: Claude (Anthropic AI)
-Descripción: Calculadora que lee operaciones como string y maneja excepciones
-"""
-
 class OperadorInvalidoError(Exception):
     def __init__(self, operador):
         self.operador = operador

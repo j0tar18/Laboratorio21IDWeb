@@ -1,4 +1,5 @@
-""""7. Crear un programa que permita Copiar el contenido de un archivo a otro. 2 versiones: una para archivos de texto y otra para archivos binarios"""
+""""7. Crear un programa que permita Copiar el contenido de un archivo a otro. 2 versiones:
+una para archivos de texto y otra para archivos binarios"""
 
 print("=== EJERCICIO 07 ===")
 
